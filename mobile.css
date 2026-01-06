@@ -1,0 +1,123 @@
+/* Responsividade para dispositivos móveis */
+@media (max-width: 768px) {
+    /* Header */
+    header .container {
+        flex-direction: column;
+        padding: 10px 0;
+    }
+    
+    .logo {
+        margin-bottom: 10px;
+        text-align: center;
+    }
+    
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    
+    nav ul li {
+        margin: 5px 10px;
+    }
+    
+    /* Hero Section */
+    .hero-title {
+        font-size: 2.5rem;
+    }
+    
+    .hero-subtitle {
+        font-size: 1.2rem;
+    }
+    
+    .social-links {
+        justify-content: center;
+    }
+    
+    .social-btn {
+        padding: 10px 15px;
+        font-size: 0.9rem;
+    }
+    
+    /* Seções */
+    section {
+        padding: 50px 0;
+    }
+    
+    .section-title {
+        font-size: 2rem;
+    }
+    
+    /* VIP Cards */
+    .vip-cards {
+        grid-template-columns: 1fr;
+    }
+    
+    .vip-card.featured {
+        transform: scale(1);
+    }
+    
+    /* Keys Grid */
+    .keys-grid {
+        grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    }
+    
+    /* Commands Grid */
+    .commands-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    /* Contact Info */
+    .contact-info {
+        grid-template-columns: 1fr;
+    }
+    
+    /* Footer */
+    .footer-content {
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
+    
+    .footer-links {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    
+    /* Modal */
+    .modal-content {
+        margin: 10% auto;
+        padding: 20px;
+        width: 95%;
+    }
+    
+    .code-box {
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    #copyCodeBtn {
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero-title {
+        font-size: 2rem;
+    }
+    
+    .ip-box {
+        padding: 15px;
+    }
+    
+    .vip-header h3 {
+        font-size: 1.3rem;
+    }
+    
+    .price {
+        font-size: 1.5rem;
+    }
+    
+    .keys-grid {
+        grid-template-columns: 1fr;
+    }
+}

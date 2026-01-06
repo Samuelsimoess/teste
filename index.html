@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Survival Flex - Servidor Minecraft</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="mobile.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Exo+2:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Cabeçalho -->
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1><span class="logo-text">SURVIVAL</span> <span class="logo-accent">FLEX</span></h1>
+                <p>SERVIDOR SEMI-ANÁRQUICO</p>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#home">Início</a></li>
+                    <li><a href="#vips">VIPs</a></li>
+                    <li><a href="#chaves">Chaves</a></li>
+                    <li><a href="#comandos">Comandos</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Seção Hero -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h2 class="hero-title">SURVIVAL <span>FLEX</span></h2>
+            <p class="hero-subtitle">Servidor Minecraft Java & Bedrock - PvP 24/7</p>
+            <p class="hero-desc">Junte-se a mais de 500 membros em nossa comunidade acolhedora! Suporte 24 horas disponível.</p>
+            <div class="server-info">
+                <div class="ip-box">
+                    <h3>IP DO SERVIDOR</h3>
+                    <div class="ip-address">
+                        <p>Java: <span>plus-01.bedhosting.com.br:25745</span></p>
+                        <p>Bedrock: <span>plus-01.bedhosting.com.br</span></p>
+                        <p>Porta: <span>25745</span></p>
+                    </div>
+                    <button class="copy-btn" data-ip="plus-01.bedhosting.com.br">Copiar IP</button>
+                </div>
+            </div>
+            <div class="social-links">
+                <a href="https://chat.whatsapp.com/HWAZ09VO06L8CYnfmCFImo?mode=wwt" class="social-btn whatsapp"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+                <a href="https://discord.gg/wSaWvEPsV" class="social-btn discord"><i class="fab fa-discord"></i> Discord</a>
+                <a href="https://youtube.com/@survivalflex?si=aBzmZVF_pC5Krtwn" class="social-btn youtube"><i class="fab fa-youtube"></i> YouTube</a>
+                <a href="https://www.instagram.com/simoes_tn?igsh=NTFrZ2t0bjd4N3Z1" class="social-btn instagram"><i class="fab fa-instagram"></i> Instagram</a>
+            </div>
+        </div>
+        <div class="hero-bg"></div>
+    </section>
+
+    <!-- Seção Vips -->
+    <section id="vips" class="vips-section">
+        <div class="container">
+            <h2 class="section-title">VIPs <span>EXCLUSIVOS</span></h2>
+            <p class="section-subtitle">Aprimore sua experiência no servidor com nossos pacotes VIP</p>
+            
+            <div class="vip-cards">
+                <!-- VIP PRO -->
+                <div class="vip-card">
+                    <div class="vip-header pro">
+                        <h3>🔥 VIP PRO</h3>
+                        <div class="price">R$ 10,60</div>
+                    </div>
+                    <ul class="vip-features">
+                        <li><i class="fas fa-check"></i> /craft - Mesa de trabalho remota</li>
+                        <li><i class="fas fa-check"></i> /anvil - Bigorna remota</li>
+                        <li><i class="fas fa-check"></i> /back - Volta ao local da morte</li>
+                        <li><i class="fas fa-check"></i> /kit - Acesso ao kit pro</li>
+                    </ul>
+                    <button class="buy-btn" data-product="VIP PRO" data-price="10.60">COMPRAR AGORA</button>
+                </div>
+                
+                <!-- VIP MASTER -->
+                <div class="vip-card">
+                    <div class="vip-header master">
+                        <h3>⭐ VIP MASTER</h3>
+                        <div class="price">R$ 16,50</div>
+                    </div>
+                    <ul class="vip-features">
+                        <li><i class="fas fa-check"></i> /craft - Mesa de trabalho remota</li>
+                        <li><i class="fas fa-check"></i> /anvil - Bigorna remota</li>
+                        <li><i class="fas fa-check"></i> /back - Volta ao local da morte</li>
+                        <li><i class="fas fa-check"></i> /stonecutter - Cortador de pedra portátil</li>
+                        <li><i class="fas fa-check"></i> /kit - Acesso ao kit master</li>
+                    </ul>
+                    <button class="buy-btn" data-product="VIP MASTER" data-price="16.50">COMPRAR AGORA</button>
+                </div>
+                
+                <!-- VIP MEGA -->
+                <div class="vip-card featured">
+                    <div class="vip-header mega">
+                        <h3>💎 VIP MEGA</h3>
+                        <div class="price">R$ 23,50</div>
+                    </div>
+                    <ul class="vip-features">
+                        <li><i class="fas fa-check"></i> /stonecutter - Cortador de pedra portátil</li>
+                        <li><i class="fas fa-check"></i> /craft - Mesa de trabalho remota</li>
+                        <li><i class="fas fa-check"></i> /anvil - Bigorna remota</li>
+                        <li><i class="fas fa-check"></i> /back - Volta ao local da morte</li>
+                        <li><i class="fas fa-check"></i> /repair all - Reparar itens</li>
+                        <li><i class="fas fa-check"></i> /ec - Ender chest remota</li>
+                        <li><i class="fas fa-check"></i> /kit - Acesso ao kit mega</li>
+                    </ul>
+                    <button class="buy-btn" data-product="VIP MEGA" data-price="23.50">COMPRAR AGORA</button>
+                </div>
+                
+                <!-- VIP HACKER -->
+                <div class="vip-card">
+                    <div class="vip-header hacker">
+                        <h3>⚔️ VIP HACKER</h3>
+                        <div class="price">R$ 29,99</div>
+                    </div>
+                    <ul class="vip-features">
+                        <li><i class="fas fa-check"></i> /stonecutter - Cortador de pedra portátil</li>
+                        <li><i class="fas fa-check"></i> /craft - Mesa de trabalho remota</li>
+                        <li><i class="fas fa-check"></i> /anvil - Bigorna remota</li>
+                        <li><i class="fas fa-check"></i> /back - Volta ao local da morte</li>
+                        <li><i class="fas fa-check"></i> /repair all - Reparar itens</li>
+                        <li><i class="fas fa-check"></i> /ec - Ender chest remota</li>
+                        <li><i class="fas fa-check"></i> /fly - Ativar/desativar voo</li>
+                        <li><i class="fas fa-check"></i> /kit - Acesso ao kit hacker</li>
+                    </ul>
+                    <button class="buy-btn" data-product="VIP HACKER" data-price="29.99">COMPRAR AGORA</button>
+                </div>
+            </div>
+            
+            <!-- Unban -->
+            <div class="unban-section">
+                <div class="unban-card">
+                    <h3>🔄 UNBAN</h3>
+                    <p>Foi banido por engano ou já cumpriu seu tempo? Adquira o Unban e retorne ao servidor!</p>
+                    <div class="price">R$ 10,00</div>
+                    <button class="buy-btn" data-product="UNBAN" data-price="10.00">COMPRAR UNBAN</button>
+                </div>
+            </div>
+            
+            <!-- Info para Youtubers/Streamers -->
+            <div class="streamer-info">
+                <h3>🎥 PARA YOUTUBERS E STREAMERS</h3>
+                <p>Youtubers e streamers em geral ganham a tag <strong>STREAMER</strong> e o <strong>KIT STREAMER</strong>!</p>
+                <p>Para mais informações, entre em contato com o dono do servidor: <strong>(12) 97408-8566</strong></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Chaves -->
+    <section id="chaves" class="keys-section">
+        <div class="container">
+            <h2 class="section-title">CHAVES <span>DE LOOTBOX</span></h2>
+            <p class="section-subtitle">Adquira chaves para abrir lootboxes no spawn do servidor</p>
+            
+            <div class="keys-grid">
+                <div class="key-card">
+                    <div class="key-header green">
+                        <h3>CHAVE BÁSICA</h3>
+                        <div class="price">R$ 3,00 <span>cada 5</span></div>
+                    </div>
+                    <button class="buy-btn" data-product="CHAVE BÁSICA (5)" data-price="3.00">COMPRAR 5 CHAVES</button>
+                </div>
+                
+                <div class="key-card">
+                    <div class="key-header purple">
+                        <h3>CHAVE MÍSTICA</h3>
+                        <div class="price">R$ 5,00 <span>cada 5</span></div>
+                    </div>
+                    <button class="buy-btn" data-product="CHAVE MÍSTICA (5)" data-price="5.00">COMPRAR 5 CHAVES</button>
+                </div>
+                
+                <div class="key-card">
+                    <div class="key-header blue">
+                        <h3>CHAVE ESPECIALISTA</h3>
+                        <div class="price">R$ 7,00 <span>cada 5</span></div>
+                    </div>
+                    <button class="buy-btn" data-product="CHAVE ESPECIALISTA (5)" data-price="7.00">COMPRAR 5 CHAVES</button>
+                </div>
+                
+                <div class="key-card">
+                    <div class="key-header orange">
+                        <h3>CHAVE LENDÁRIA</h3>
+                        <div class="price">R$ 9,00 <span>cada 5</span></div>
+                    </div>
+                    <button class="buy-btn" data-product="CHAVE LENDÁRIA (5)" data-price="9.00">COMPRAR 5 CHAVES</button>
+                </div>
+                
+                <div class="key-card">
+                    <div class="key-header red">
+                        <h3>CHAVE DIVINA</h3>
+                        <div class="price">R$ 11,00 <span>cada 5</span></div>
+                    </div>
+                    <button class="buy-btn" data-product="CHAVE DIVINA (5)" data-price="11.00">COMPRAR 5 CHAVES</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Comandos -->
+    <section id="comandos" class="commands-section">
+        <div class="container">
+            <h2 class="section-title">COMANDOS <span>DO SERVIDOR</span></h2>
+            <p class="section-subtitle">Conheça os comandos básicos disponíveis no Survival Flex</p>
+            
+            <div class="commands-grid">
+                <div class="command-card">
+                    <h3>/kit</h3>
+                    <p>Acessa kits disponíveis para seu nível</p>
+                </div>
+                <div class="command-card">
+                    <h3>/shop</h3>
+                    <p>Abre a loja do servidor</p>
+                </div>
+                <div class="command-card">
+                    <h3>/sellgui</h3>
+                    <p>Interface para vender itens</p>
+                </div>
+                <div class="command-card">
+                    <h3>/rtp</h3>
+                    <p>Teleporta para um local aleatório</p>
+                </div>
+                <div class="command-card">
+                    <h3>/warp</h3>
+                    <p>Teleporta para warps definidos</p>
+                </div>
+                <div class="command-card">
+                    <h3>/tpa</h3>
+                    <p>Solicita teleporte para um jogador</p>
+                </div>
+                <div class="command-card">
+                    <h3>/tpaccept</h3>
+                    <p>Aceita solicitação de teleporte</p>
+                </div>
+                <div class="command-card">
+                    <h3>/sethome</h3>
+                    <p>Define sua home pessoal</p>
+                </div>
+                <div class="command-card">
+                    <h3>/home</h3>
+                    <p>Teleporta para sua home</p>
+                </div>
+                <div class="command-card">
+                    <h3>/balancetop</h3>
+                    <p>Mostra o ranking de jogadores mais ricos</p>
+                </div>
+                <div class="command-card">
+                    <h3>/pay</h3>
+                    <p>Transfere dinheiro para outro jogador</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Contato -->
+    <section id="contato" class="contact-section">
+        <div class="container">
+            <h2 class="section-title">CONTATO <span>& SUPORTE</span></h2>
+            
+            <div class="contact-info">
+                <div class="contact-card">
+                    <i class="fas fa-headset"></i>
+                    <h3>SUPORTE 24H</h3>
+                    <p>Problemas no servidor? Entre em contato conosco!</p>
+                    <div class="contact-number">(12) 97408-8566</div>
+                </div>
+                
+                <div class="contact-card">
+                    <i class="fas fa-crown"></i>
+                    <h3>DONO DO SERVIDOR</h3>
+                    <p>Para parcerias e informações importantes</p>
+                    <div class="contact-number">(12) 97408-8566</div>
+                </div>
+                
+                <div class="contact-card">
+                    <i class="fas fa-exclamation-triangle"></i>
+                    <h3>REGRAS DO SERVIDOR</h3>
+                    <p>PvP, roubo e destruição de bases são permitidos</p>
+                    <p><strong>PROIBIDO:</strong> Hacks, cheats ou qualquer vantagem injusta</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal de Compra -->
+    <div id="purchaseModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2>FINALIZAR COMPRA</h2>
+            <div class="purchase-info">
+                <p id="productName"></p>
+                <p id="productPrice"></p>
+            </div>
+            <div class="purchase-code">
+                <h3>SEU CÓDIGO DE COMPRA:</h3>
+                <div class="code-box">
+                    <span id="purchaseCode">SF-XXXX-XXXX</span>
+                    <button id="copyCodeBtn">Copiar</button>
+                </div>
+            </div>
+            <div class="purchase-steps">
+                <h3>PARA COMPLETAR SUA COMPRA:</h3>
+                <ol>
+                    <li>Envie uma mensagem para <strong>(12) 97408-8566</strong> com o código acima</li>
+                    <li>Efetue o pagamento via PIX usando a chave: <strong>(12) 97408-8566</strong></li>
+                    <li>Aguarde a confirmação do pagamento</li>
+                </ol>
+                <div class="warning">
+                    <p><strong>ATENÇÃO:</strong> Se não preencher corretamente ou pagar menos do que o valor devido, a compra não será válida!</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Rodapé -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h2>SURVIVAL FLEX</h2>
+                    <p>Servidor Minecraft Semi-Anárquico</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#home">Início</a>
+                    <a href="#vips">VIPs</a>
+                    <a href="#chaves">Chaves</a>
+                    <a href="#comandos">Comandos</a>
+                    <a href="#contato">Contato</a>
+                </div>
+                <div class="footer-social">
+                    <a href="https://chat.whatsapp.com/HWAZ09VO06L8CYnfmCFImo?mode=wwt"><i class="fab fa-whatsapp"></i></a>
+                    <a href="https://discord.gg/wSaWvEPsV"><i class="fab fa-discord"></i></a>
+                    <a href="https://youtube.com/@survivalflex?si=aBzmZVF_pC5Krtwn"><i class="fab fa-youtube"></i></a>
+                    <a href="https://www.instagram.com/simoes_tn?igsh=NTFrZ2t0bjd4N3Z1"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 Survival Flex - Todos os direitos reservados</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
